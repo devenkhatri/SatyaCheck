@@ -1,0 +1,5 @@
+{
+  "name": "SatyaCheck - Gujarati News Fact Checker",
+  "description": "A powerful fact-checking tool for Gujarati news articles using Gemini AI and Google Search Grounding to verify claims and provide confidence scores.",
+  "requestFramePermissions": []
+}
